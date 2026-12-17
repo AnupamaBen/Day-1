@@ -1,0 +1,35 @@
+
+body {
+    margin: 50px;
+    background-color: rgb(230, 225, 226);
+    text-align: Left;
+    font-family: Arial;
+    
+}
+h3 {
+    color: darkblue;
+}
+.navbar {
+    background-color: #cc9ea3da;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar h2 {
+    color: #309bc9;
+}
+p{
+    color: #62475a;
+    font-size: 18px;
+    line-height: 1.6;
+}
+.navbar a {
+    text-decoration: none;
+    color: #62475a;
+    margin: 10px;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;}
